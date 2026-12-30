@@ -100,11 +100,11 @@ export class TableButton extends Component {
   }
 
   render() {
-    if (this.props.href && this.props.href !== 'undefined' && this.props.href !== this.props.value) {
+    if (this.props.href && this.props.href !== 'undefined' && this.props.href !== '') {
       return (
         <a href={this.props.href} className={"btn btn-outline-secondary"}>{this.props.text}</a>
       );
-    } else if (this.props.formFields.length > 0) {
+    } else if (this.props.formFields && this.props.formFields.length > 0) {
       return (
         <button type={"button"}
                 className={"btn btn-outline-secondary"}
@@ -113,5 +113,6 @@ export class TableButton extends Component {
         </button>
       );
     }
+    return null;
   }
 }

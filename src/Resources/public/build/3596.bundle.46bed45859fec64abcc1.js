@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(self.webpackChunkframeworkbundle)?self.webpackChunkframeworkbundle:self.webpackChunkframeworkbundle=[]).push([[3596],{83596(e,r,a){a.d(r,{default:()=>n});var u=a(30477),k=a(696);class n extends k.A{decodeBlock(e){return(0,u.U)(new Uint8Array(e)).buffer}}}}]);
